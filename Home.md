@@ -1,5 +1,5 @@
 TEC Serial Board - Ben Grimmett (4 Mar 2020)
-[Hardware](https://www.reddit.com/r/TEC1/?f=flair_name%3A%22Hardware%22)
+![image](https://github.com/user-attachments/assets/55a8e4e7-a1e3-4db0-9885-7ea31b3f6e2b)
 The things you find under the bench...
 
 r/TEC1 - TEC Serial Board - Ben Grimmett (4 Mar 2020)
@@ -40,6 +40,7 @@ You can program these chips via a drag and drop schematic screen, linking 74 ser
 
 Or you can code in vhdl or verilog for a more optimised tailored solution for your project.
 Happy to make a thread with code examples to get you started.
+![image](https://github.com/user-attachments/assets/932755f5-f963-4f1f-9768-1a7ffba23996)
 
 Comment Image
 
@@ -70,4 +71,4 @@ Edit: Changed a little bit here.- $1000 is the tx buffer - Auto send on write,- 
 
 If I get these made up in bulk, I could squeeze 128k of banked sram on this thing too...Who's up for a micro bootstrap coding competition?!?
 
-Comment Image
+![image](https://github.com/user-attachments/assets/39b60341-3a70-459e-a7fc-ea15482e3a3e)
